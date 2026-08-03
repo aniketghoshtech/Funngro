@@ -1,0 +1,6 @@
+{
+  "name": "Funngro",
+  "description": "Funngro connects talented teenagers with real companies. Build experience, earn money, and start your career while studying.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
